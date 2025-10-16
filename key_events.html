@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colores por Tecla</title>
+<link rel="stylesheet" href="assets/css/common.css">
+<link rel="stylesheet" href="assets/css/keys.css">
+</head><body>
+<h1>Control con Teclado</h1>
+<p class="hint">a: rosado | s: naranjo | d: celeste — q/w/e: crear nuevo div morado/gris/café</p>
+<div id="key"></div>
+<div class="stack" id="stack"></div>
+<script>
+let colorActual='';const keyDiv=document.getElementById('key');const stack=document.getElementById('stack');
+document.addEventListener('keydown',function(event){const k=event.key.toLowerCase();
+if(k==='a'){colorActual='pink';keyDiv.style.backgroundColor=colorActual;}
+else if(k==='s'){colorActual='orange';keyDiv.style.backgroundColor=colorActual;}
+else if(k==='d'){colorActual='lightblue';keyDiv.style.backgroundColor=colorActual;}
+if(k==='q'||k==='w'||k==='e'){const nuevo=document.createElement('div');nuevo.className='spawn';
+if(k==='q')nuevo.style.backgroundColor='purple';if(k==='w')nuevo.style.backgroundColor='gray';if(k==='e')nuevo.style.backgroundColor='saddlebrown';stack.appendChild(nuevo);} });
+</script>
+</body></html>

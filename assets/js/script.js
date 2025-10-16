@@ -1,0 +1,1 @@
+function pintar(el,color='green'){el.style.backgroundColor=color;}const ele=document.getElementById('ele1');ele.addEventListener('click',(e)=>{pintar(e.currentTarget,'yellow');});
